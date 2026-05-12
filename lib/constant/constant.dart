@@ -37,7 +37,7 @@ class Constant {
   static String userRoleVendor = 'vendor';
 
   static UserModel? userModel;
-  static const globalUrl = "https://Replace_your_domain/";
+  static const globalUrl = "https://secygo.hafrik.com/store/";
   static const commissionSubscriptionID = "J0RwvxCWhZzQQD7Kc2Ll";
 
   static bool isZoneAvailable = false;
